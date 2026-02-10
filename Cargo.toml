@@ -5,6 +5,7 @@ edition = "2024"
 
 [dependencies]
 bevy = { version = "0.18.0", features = ["dynamic_linking"] }
+pyo3 = { version = "0.28.0", features = ["auto-initialize"] }
 # Enable a small amount of optimization in the dev profile.
 [profile.dev]
 opt-level = 1
